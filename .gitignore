@@ -54,3 +54,7 @@ media/
 # Database files
 *.db
 *.sqlite3
+
+# Other
+prompt.txt
+*.csv
