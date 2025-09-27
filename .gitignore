@@ -1,0 +1,56 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Python-specific
+*.egg
+*.egg-info/
+dist/
+build/
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.pytest_cache/
+
+# FastAPI static and media folders (if used)
+static/
+media/
+
+# IDEs
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# dotenv files
+.env
+.env.*
+
+# Database files
+*.db
+*.sqlite3
